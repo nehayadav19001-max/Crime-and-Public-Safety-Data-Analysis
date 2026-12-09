@@ -1,0 +1,1000 @@
+incident_id,date,time,crime_type,location,district,severity,status
+1,2024-01-01,Evening,Cybercrime,Public Place,Jowai,Medium,Solved
+2,2024-01-02,Night,Theft,Highway,Jowai,Low,Solved
+3,2024-01-03,Morning,Theft,Public Place,Shillong,Low,Under Investigation
+4,2024-01-04,Evening,Theft,Residential Area,Nongpoh,Low,Pending
+5,2024-01-05,Evening,Fraud,Market,Williamnagar,High,Solved
+6,2024-01-06,Night,Burglary,Highway,Baghmara,Low,Pending
+7,2024-01-07,Morning,Fraud,Residential Area,Shillong,Low,Solved
+8,2024-01-08,Morning,Burglary,Residential Area,Shillong,High,Solved
+9,2024-01-09,Evening,Fraud,Highway,Williamnagar,High,Solved
+10,2024-01-10,Afternoon,Fraud,Public Place,Nongpoh,Low,Solved
+11,2024-01-11,Evening,Cybercrime,Residential Area,Unknown,High,Pending
+12,2024-01-12,Evening,Assault,Commercial Area,Jowai,Medium,Solved
+13,2024-01-13,Evening,Fraud,Residential Area,Williamnagar,Medium,Under Investigation
+14,2024-01-14,Evening,Cybercrime,Public Place,Williamnagar,High,Under Investigation
+15,2024-01-15,Night,Robbery,Public Place,Nongpoh,High,Pending
+16,2024-01-16,Morning,Assault,Commercial Area,Jowai,Low,Solved
+17,2024-01-17,Night,Fraud,Residential Area,Shillong,High,Under Investigation
+18,2024-01-18,Night,Theft,Public Place,Tura,Low,Pending
+19,2024-01-19,Night,Robbery,Highway,Baghmara,Medium,Solved
+20,2024-01-20,Evening,Robbery,Market,Shillong,High,Under Investigation
+21,2024-01-21,Afternoon,Cybercrime,Market,Nongpoh,Low,Under Investigation
+22,2024-01-22,Morning,Robbery,Market,Baghmara,Low,Pending
+23,2024-01-23,Afternoon,Assault,Residential Area,Tura,Medium,Solved
+24,2024-01-24,Night,Fraud,Commercial Area,Tura,High,Solved
+25,2024-01-25,Night,Fraud,Public Place,Jowai,Medium,Under Investigation
+26,2024-01-26,Afternoon,Unknown,Highway,Baghmara,Low,Under Investigation
+27,2024-01-27,Afternoon,Cybercrime,Highway,Jowai,Low,Under Investigation
+28,2024-01-28,Afternoon,Theft,Residential Area,Shillong,High,Solved
+29,2024-01-29,Night,Robbery,Market,Williamnagar,Low,Pending
+30,2024-01-30,Night,Theft,Residential Area,Williamnagar,High,Pending
+31,2024-01-31,Morning,Assault,Commercial Area,Williamnagar,Medium,Solved
+32,2024-02-01,Morning,Fraud,Commercial Area,Baghmara,High,Pending
+33,2024-02-02,Night,Robbery,Public Place,Williamnagar,High,Under Investigation
+34,2024-02-03,Afternoon,Theft,Public Place,Shillong,Low,Pending
+35,2024-02-04,Afternoon,Cybercrime,Commercial Area,Jowai,Low,Pending
+36,2024-02-05,Morning,Assault,Commercial Area,Baghmara,High,Pending
+37,2024-02-06,Night,Assault,Commercial Area,Jowai,Low,Under Investigation
+38,2024-02-07,Morning,Theft,Residential Area,Baghmara,Low,Solved
+39,2024-02-08,Morning,Fraud,Commercial Area,Jowai,Low,Under Investigation
+40,2024-02-09,Evening,Theft,Highway,Tura,High,Solved
+41,2024-02-10,Evening,Robbery,Market,Jowai,Low,Unknown
+42,2024-02-11,Evening,Theft,Commercial Area,Williamnagar,High,Solved
+43,2024-02-12,Afternoon,Assault,Market,Tura,Low,Pending
+44,2024-02-13,Night,Theft,Residential Area,Jowai,Medium,Pending
+45,2024-02-14,Night,Fraud,Market,Baghmara,Low,Solved
+46,2024-02-15,Night,Cybercrime,Residential Area,Baghmara,Low,Solved
+47,2024-02-16,Night,Burglary,Highway,Baghmara,High,Pending
+48,2024-02-17,Evening,Theft,Residential Area,Nongpoh,High,Under Investigation
+49,2024-02-18,Afternoon,Fraud,Residential Area,Shillong,Low,Solved
+50,2024-02-19,Afternoon,Fraud,Public Place,Baghmara,Medium,Under Investigation
+52,2024-02-21,Afternoon,Assault,Commercial Area,Baghmara,Low,Solved
+53,2024-02-22,Evening,Fraud,Highway,Nongpoh,Medium,Under Investigation
+54,2024-02-23,Night,Fraud,Highway,Williamnagar,High,Under Investigation
+55,2024-02-24,Evening,Fraud,Commercial Area,Tura,Low,Under Investigation
+56,2024-02-25,Night,Fraud,Public Place,Nongpoh,High,Pending
+57,2024-02-26,Night,Robbery,Commercial Area,Williamnagar,High,Pending
+58,2024-02-27,Morning,Robbery,Public Place,Tura,Medium,Under Investigation
+59,2024-02-28,Evening,Assault,Highway,Jowai,Medium,Under Investigation
+60,2024-02-29,Morning,Theft,Market,Shillong,High,Pending
+61,2024-03-01,Evening,Fraud,Highway,Shillong,Low,Under Investigation
+62,2024-03-02,Evening,Cybercrime,Highway,Nongpoh,High,Under Investigation
+63,2024-03-03,Morning,Theft,Residential Area,Williamnagar,Low,Pending
+64,2024-03-04,Morning,Cybercrime,Residential Area,Shillong,Low,Under Investigation
+65,2024-03-05,Evening,Theft,Residential Area,Williamnagar,Medium,Under Investigation
+66,2024-03-06,Afternoon,Assault,Residential Area,Williamnagar,Low,Under Investigation
+67,2024-03-07,Night,Fraud,Public Place,Nongpoh,Low,Pending
+68,2024-03-08,Morning,Fraud,Commercial Area,Nongpoh,High,Under Investigation
+69,2024-03-09,Night,Burglary,Market,Nongpoh,Medium,Pending
+70,2024-03-10,Afternoon,Cybercrime,Highway,Shillong,Low,Pending
+71,2024-03-11,Afternoon,Theft,Public Place,Nongpoh,Low,Solved
+72,2024-03-12,Afternoon,Theft,Market,Shillong,Medium,Solved
+73,2024-03-13,Morning,Robbery,Public Place,Nongpoh,High,Under Investigation
+74,2024-03-14,Afternoon,Burglary,Public Place,Baghmara,Medium,Pending
+75,2024-03-15,Morning,Robbery,Highway,Williamnagar,Medium,Solved
+76,2024-03-16,Afternoon,Robbery,Commercial Area,Nongpoh,Low,Under Investigation
+77,2024-03-17,Night,Robbery,Residential Area,Tura,Low,Solved
+78,2024-03-18,Night,Cybercrime,Commercial Area,Williamnagar,High,Solved
+79,2024-03-19,Evening,Cybercrime,Highway,Williamnagar,Low,Pending
+80,2024-03-20,Night,Assault,Highway,Nongpoh,Low,Pending
+81,2024-03-21,Evening,Assault,Highway,Jowai,Medium,Solved
+82,2024-03-22,Night,Robbery,Market,Nongpoh,Low,Solved
+83,2024-03-23,Morning,Burglary,Commercial Area,Williamnagar,High,Pending
+84,2024-03-24,Night,Theft,Commercial Area,Tura,Medium,Under Investigation
+85,2024-03-25,Evening,Cybercrime,Public Place,Williamnagar,High,Pending
+86,2024-03-26,Evening,Burglary,Public Place,Tura,Medium,Solved
+87,2024-03-27,Afternoon,Fraud,Public Place,Shillong,Low,Under Investigation
+88,2024-03-28,Morning,Cybercrime,Highway,Baghmara,Medium,Solved
+89,2024-03-29,Night,Cybercrime,Commercial Area,Williamnagar,Medium,Under Investigation
+90,2024-03-30,Afternoon,Assault,Highway,Nongpoh,Low,Solved
+91,2024-03-31,Night,Theft,Market,Shillong,Low,Under Investigation
+92,2024-04-01,Night,Theft,Public Place,Baghmara,High,Under Investigation
+93,2024-04-02,Afternoon,Fraud,Highway,Nongpoh,High,Solved
+94,2024-04-03,Afternoon,Fraud,Highway,Jowai,Low,Under Investigation
+95,2024-04-04,Afternoon,Cybercrime,Market,Nongpoh,Low,Pending
+96,2024-04-05,Afternoon,Robbery,Residential Area,Tura,Low,Solved
+97,2024-04-06,Afternoon,Assault,Commercial Area,Tura,Medium,Pending
+98,2024-04-07,Night,Assault,Residential Area,Jowai,Medium,Solved
+99,2024-04-08,Afternoon,Cybercrime,Public Place,Shillong,Medium,Under Investigation
+100,2024-04-09,Morning,Burglary,Highway,Baghmara,Low,Under Investigation
+101,2024-04-10,Evening,Robbery,Market,Nongpoh,High,Under Investigation
+102,2024-04-11,Afternoon,Cybercrime,Market,Tura,Low,Solved
+103,2024-04-12,Afternoon,Robbery,Commercial Area,Shillong,Medium,Pending
+104,2024-04-13,Night,Robbery,Residential Area,Jowai,Medium,Pending
+105,2024-04-14,Afternoon,Robbery,Commercial Area,Williamnagar,Low,Solved
+106,2024-04-15,Afternoon,Cybercrime,Highway,Tura,Low,Solved
+107,2024-04-16,Afternoon,Assault,Commercial Area,Jowai,Medium,Pending
+108,2024-04-17,Night,Assault,Market,Nongpoh,Medium,Pending
+109,2024-04-18,Afternoon,Robbery,Market,Baghmara,Medium,Pending
+110,2024-04-19,Evening,Burglary,Public Place,Tura,Low,Pending
+111,2024-04-20,Night,Theft,Public Place,Tura,Medium,Solved
+112,2024-04-21,Evening,Cybercrime,Highway,Nongpoh,Medium,Solved
+113,2024-04-22,Night,Theft,Residential Area,Williamnagar,High,Under Investigation
+114,2024-04-23,Afternoon,Burglary,Commercial Area,Shillong,Low,Pending
+115,2024-04-24,Evening,Cybercrime,Highway,Baghmara,High,Under Investigation
+116,2024-04-25,Night,Robbery,Public Place,Tura,High,Solved
+117,2024-04-26,Morning,Assault,Commercial Area,Baghmara,Medium,Solved
+118,2024-04-27,Afternoon,Theft,Public Place,Tura,Low,Under Investigation
+119,2024-04-28,Night,Fraud,Commercial Area,Baghmara,Medium,Pending
+120,2024-04-29,Morning,Fraud,Residential Area,Jowai,Low,Pending
+121,2024-04-30,Night,Burglary,Highway,Tura,High,Pending
+122,2024-05-01,Morning,Robbery,Commercial Area,Baghmara,Low,Pending
+123,2024-05-02,Afternoon,Theft,Market,Shillong,Medium,Under Investigation
+124,2024-05-03,Evening,Robbery,Market,Jowai,Medium,Under Investigation
+125,2024-05-04,Morning,Theft,Commercial Area,Jowai,Medium,Solved
+126,2024-05-05,Night,Burglary,Commercial Area,Shillong,Low,Pending
+127,2024-05-06,Afternoon,Burglary,Commercial Area,Baghmara,High,Pending
+128,2024-05-07,Morning,Fraud,Market,Nongpoh,High,Pending
+129,2024-05-08,Night,Robbery,Market,Shillong,Low,Under Investigation
+130,2024-05-09,Night,Cybercrime,Commercial Area,Baghmara,Medium,Pending
+131,2024-05-10,Night,Fraud,Public Place,Shillong,High,Under Investigation
+132,2024-05-11,Morning,Robbery,Public Place,Shillong,Medium,Pending
+133,2024-05-12,Morning,Fraud,Residential Area,Tura,Low,Pending
+134,2024-05-13,Morning,Cybercrime,Highway,Baghmara,Medium,Solved
+135,2024-05-14,Evening,Assault,Public Place,Nongpoh,High,Pending
+136,2024-05-15,Morning,Assault,Market,Tura,High,Pending
+137,2024-05-16,Morning,Assault,Public Place,Shillong,Medium,Solved
+138,2024-05-17,Morning,Assault,Residential Area,Williamnagar,Low,Under Investigation
+139,2024-05-18,Evening,Theft,Residential Area,Shillong,Medium,Under Investigation
+140,2024-05-19,Morning,Assault,Highway,Shillong,Low,Pending
+141,2024-05-20,Night,Cybercrime,Public Place,Baghmara,Medium,Under Investigation
+142,2024-05-21,Morning,Burglary,Market,Baghmara,High,Pending
+143,2024-05-22,Night,Burglary,Market,Tura,Low,Solved
+144,2024-05-23,Night,Theft,Commercial Area,Nongpoh,Low,Solved
+145,2024-05-24,Night,Assault,Market,Tura,Low,Pending
+146,2024-05-25,Evening,Assault,Highway,Jowai,High,Solved
+147,2024-05-26,Evening,Assault,Highway,Shillong,Medium,Solved
+148,2024-05-27,Evening,Fraud,Market,Williamnagar,High,Pending
+149,2024-05-28,Morning,Robbery,Market,Shillong,Low,Pending
+150,2024-05-29,Night,Fraud,Commercial Area,Shillong,Medium,Solved
+151,2024-05-30,Evening,Robbery,Market,Tura,High,Under Investigation
+152,2024-05-31,Evening,Assault,Commercial Area,Williamnagar,Low,Under Investigation
+153,2024-06-01,Morning,Assault,Commercial Area,Williamnagar,Low,Pending
+154,2024-06-02,Evening,Fraud,Market,Williamnagar,High,Pending
+155,2024-06-03,Morning,Fraud,Residential Area,Tura,High,Under Investigation
+156,2024-06-04,Afternoon,Robbery,Residential Area,Shillong,High,Solved
+157,2024-06-05,Evening,Burglary,Commercial Area,Tura,Low,Under Investigation
+158,2024-06-06,Afternoon,Robbery,Market,Baghmara,High,Under Investigation
+159,2024-06-07,Morning,Fraud,Residential Area,Baghmara,Low,Under Investigation
+160,2024-06-08,Night,Cybercrime,Market,Tura,High,Under Investigation
+161,2024-06-09,Evening,Fraud,Market,Williamnagar,Low,Pending
+162,2024-06-10,Morning,Cybercrime,Market,Shillong,Low,Pending
+163,2024-06-11,Night,Theft,Public Place,Tura,Medium,Solved
+164,2024-06-12,Night,Fraud,Market,Tura,High,Solved
+165,2024-06-13,Afternoon,Theft,Public Place,Tura,High,Solved
+166,2024-06-14,Morning,Burglary,Commercial Area,Jowai,Low,Solved
+167,2024-06-15,Night,Robbery,Residential Area,Baghmara,Low,Under Investigation
+168,2024-06-16,Evening,Cybercrime,Residential Area,Williamnagar,Low,Pending
+169,2024-06-17,Evening,Robbery,Residential Area,Nongpoh,Medium,Pending
+170,2024-06-18,Afternoon,Theft,Residential Area,Williamnagar,Medium,Solved
+171,2024-06-19,Night,Cybercrime,Residential Area,Nongpoh,Low,Solved
+172,2024-06-20,Morning,Robbery,Residential Area,Jowai,High,Under Investigation
+173,2024-06-21,Evening,Fraud,Residential Area,Tura,High,Under Investigation
+174,2024-06-22,Night,Assault,Commercial Area,Jowai,Medium,Solved
+175,2024-06-23,Night,Theft,Market,Jowai,Medium,Pending
+176,2024-06-24,Afternoon,Robbery,Highway,Shillong,Low,Pending
+177,2024-06-25,Evening,Theft,Public Place,Baghmara,High,Pending
+178,2024-06-26,Evening,Theft,Highway,Nongpoh,Low,Solved
+179,2024-06-27,Morning,Cybercrime,Highway,Tura,Medium,Pending
+180,2024-06-28,Evening,Cybercrime,Market,Nongpoh,High,Under Investigation
+181,2024-06-29,Morning,Assault,Market,Williamnagar,High,Under Investigation
+182,2024-06-30,Evening,Fraud,Market,Nongpoh,Medium,Solved
+183,2024-07-01,Afternoon,Theft,Residential Area,Williamnagar,Low,Under Investigation
+184,2024-07-02,Evening,Robbery,Commercial Area,Baghmara,Low,Solved
+185,2024-07-03,Morning,Burglary,Residential Area,Williamnagar,High,Pending
+186,2024-07-04,Morning,Theft,Commercial Area,Nongpoh,Medium,Pending
+187,2024-07-05,Afternoon,Theft,Commercial Area,Nongpoh,High,Pending
+188,2024-07-06,Evening,Assault,Highway,Williamnagar,Medium,Under Investigation
+189,2024-07-07,Evening,Fraud,Highway,Jowai,Low,Solved
+190,2024-07-08,Afternoon,Burglary,Commercial Area,Baghmara,Medium,Pending
+191,2024-07-09,Evening,Cybercrime,Commercial Area,Shillong,Low,Solved
+192,2024-07-10,Evening,Cybercrime,Residential Area,Tura,Medium,Pending
+193,2024-07-11,Morning,Robbery,Residential Area,Nongpoh,High,Under Investigation
+194,2024-07-12,Evening,Burglary,Highway,Tura,Low,Under Investigation
+195,2024-07-13,Evening,Cybercrime,Market,Shillong,High,Solved
+196,2024-07-14,Afternoon,Robbery,Commercial Area,Tura,High,Under Investigation
+197,2024-07-15,Afternoon,Fraud,Residential Area,Shillong,Low,Under Investigation
+198,2024-07-16,Night,Robbery,Highway,Williamnagar,Low,Solved
+199,2024-07-17,Morning,Cybercrime,Residential Area,Jowai,High,Pending
+200,2024-07-18,Evening,Assault,Commercial Area,Nongpoh,High,Under Investigation
+201,2024-07-19,Evening,Assault,Commercial Area,Shillong,High,Solved
+202,2024-07-20,Night,Assault,Public Place,Tura,High,Under Investigation
+203,2024-07-21,Evening,Cybercrime,Market,Nongpoh,Low,Under Investigation
+204,2024-07-22,Morning,Assault,Public Place,Jowai,Low,Under Investigation
+205,2024-07-23,Night,Burglary,Highway,Williamnagar,High,Under Investigation
+206,2024-07-24,Morning,Fraud,Residential Area,Nongpoh,Medium,Solved
+207,2024-07-25,Night,Robbery,Highway,Shillong,Medium,Solved
+208,2024-07-26,Night,Robbery,Commercial Area,Jowai,Low,Solved
+209,2024-07-27,Afternoon,Cybercrime,Public Place,Tura,High,Under Investigation
+210,2024-07-28,Morning,Assault,Public Place,Jowai,High,Under Investigation
+211,2024-07-29,Evening,Assault,Public Place,Jowai,Low,Under Investigation
+212,2024-07-30,Evening,Theft,Highway,Baghmara,Medium,Solved
+213,2024-07-31,Morning,Fraud,Commercial Area,Jowai,Medium,Under Investigation
+214,2024-08-01,Evening,Burglary,Residential Area,Jowai,Medium,Pending
+215,2024-08-02,Evening,Robbery,Residential Area,Nongpoh,Low,Under Investigation
+216,2024-08-03,Morning,Theft,Highway,Tura,Medium,Pending
+217,2024-08-04,Night,Theft,Public Place,Nongpoh,Low,Under Investigation
+218,2024-08-05,Morning,Cybercrime,Market,Nongpoh,Low,Solved
+219,2024-08-06,Night,Robbery,Highway,Shillong,High,Under Investigation
+220,2024-08-07,Evening,Cybercrime,Highway,Nongpoh,Medium,Pending
+221,2024-08-08,Evening,Burglary,Commercial Area,Baghmara,Low,Pending
+222,2024-08-09,Evening,Theft,Residential Area,Baghmara,Medium,Under Investigation
+223,2024-08-10,Afternoon,Theft,Highway,Shillong,Medium,Pending
+224,2024-08-11,Night,Fraud,Highway,Williamnagar,High,Pending
+225,2024-08-12,Afternoon,Burglary,Public Place,Tura,Medium,Solved
+226,2024-08-13,Afternoon,Theft,Public Place,Tura,High,Under Investigation
+227,2024-08-14,Morning,Burglary,Market,Nongpoh,Low,Under Investigation
+228,2024-08-15,Afternoon,Robbery,Commercial Area,Nongpoh,Medium,Under Investigation
+229,2024-08-16,Morning,Assault,Market,Williamnagar,Low,Pending
+230,2024-08-17,Morning,Theft,Public Place,Nongpoh,Medium,Under Investigation
+231,2024-08-18,Afternoon,Fraud,Residential Area,Tura,Low,Under Investigation
+232,2024-08-19,Night,Robbery,Public Place,Jowai,Medium,Solved
+233,2024-08-20,Night,Burglary,Commercial Area,Baghmara,Medium,Solved
+234,2024-08-21,Night,Cybercrime,Public Place,Jowai,Medium,Solved
+235,2024-08-22,Night,Robbery,Commercial Area,Jowai,Medium,Pending
+236,2024-08-23,Night,Theft,Commercial Area,Tura,Medium,Under Investigation
+237,2024-08-24,Afternoon,Burglary,Commercial Area,Jowai,Medium,Solved
+238,2024-08-25,Afternoon,Assault,Commercial Area,Williamnagar,Medium,Solved
+239,2024-08-26,Evening,Robbery,Commercial Area,Shillong,Medium,Solved
+240,2024-08-27,Night,Theft,Residential Area,Nongpoh,Medium,Under Investigation
+241,2024-08-28,Afternoon,Fraud,Market,Shillong,Low,Under Investigation
+242,2024-08-29,Evening,Cybercrime,Highway,Baghmara,High,Under Investigation
+243,2024-08-30,Night,Burglary,Market,Nongpoh,Medium,Pending
+244,2024-08-31,Morning,Robbery,Commercial Area,Jowai,High,Pending
+245,2024-09-01,Evening,Robbery,Residential Area,Baghmara,Medium,Solved
+246,2024-09-02,Afternoon,Assault,Public Place,Nongpoh,Medium,Under Investigation
+247,2024-09-03,Morning,Assault,Residential Area,Williamnagar,Low,Solved
+248,2024-09-04,Morning,Fraud,Commercial Area,Williamnagar,Low,Under Investigation
+249,2024-09-05,Morning,Cybercrime,Residential Area,Williamnagar,High,Under Investigation
+250,2024-09-06,Evening,Fraud,Residential Area,Williamnagar,Low,Under Investigation
+251,2024-09-07,Afternoon,Theft,Commercial Area,Jowai,Low,Pending
+252,2024-09-08,Morning,Theft,Residential Area,Shillong,High,Pending
+253,2024-09-09,Night,Fraud,Highway,Nongpoh,Low,Under Investigation
+254,2024-09-10,Morning,Cybercrime,Highway,Jowai,Medium,Solved
+255,2024-09-11,Morning,Fraud,Residential Area,Williamnagar,High,Under Investigation
+256,2024-09-12,Evening,Cybercrime,Public Place,Shillong,High,Under Investigation
+257,2024-09-13,Evening,Cybercrime,Commercial Area,Baghmara,Medium,Solved
+258,2024-09-14,Afternoon,Burglary,Highway,Baghmara,Low,Under Investigation
+259,2024-09-15,Night,Cybercrime,Public Place,Baghmara,High,Solved
+260,2024-09-16,Evening,Assault,Residential Area,Williamnagar,High,Pending
+261,2024-09-17,Morning,Cybercrime,Public Place,Baghmara,Medium,Pending
+262,2024-09-18,Afternoon,Cybercrime,Market,Tura,Medium,Solved
+263,2024-09-19,Morning,Cybercrime,Highway,Nongpoh,Low,Pending
+264,2024-09-20,Morning,Theft,Residential Area,Nongpoh,High,Pending
+265,2024-09-21,Evening,Assault,Commercial Area,Williamnagar,Low,Solved
+266,2024-09-22,Afternoon,Assault,Residential Area,Tura,Low,Pending
+267,2024-09-23,Night,Fraud,Commercial Area,Jowai,Medium,Under Investigation
+268,2024-09-24,Night,Burglary,Residential Area,Jowai,High,Under Investigation
+269,2024-09-25,Evening,Cybercrime,Public Place,Baghmara,High,Solved
+270,2024-09-26,Evening,Robbery,Public Place,Shillong,High,Pending
+271,2024-09-27,Afternoon,Burglary,Public Place,Jowai,Medium,Under Investigation
+272,2024-09-28,Night,Burglary,Market,Shillong,Medium,Under Investigation
+273,2024-09-29,Night,Assault,Commercial Area,Nongpoh,Medium,Pending
+274,2024-09-30,Night,Burglary,Public Place,Shillong,Medium,Pending
+275,2024-10-01,Morning,Cybercrime,Market,Nongpoh,Medium,Under Investigation
+276,2024-10-02,Night,Cybercrime,Commercial Area,Tura,High,Under Investigation
+277,2024-10-03,Morning,Theft,Residential Area,Tura,Low,Solved
+278,2024-10-04,Afternoon,Cybercrime,Market,Williamnagar,High,Solved
+279,2024-10-05,Morning,Cybercrime,Highway,Williamnagar,Low,Under Investigation
+280,2024-10-06,Afternoon,Assault,Market,Baghmara,Medium,Solved
+281,2024-10-07,Night,Cybercrime,Market,Jowai,Low,Under Investigation
+282,2024-10-08,Night,Theft,Commercial Area,Baghmara,High,Under Investigation
+283,2024-10-09,Afternoon,Robbery,Residential Area,Nongpoh,High,Solved
+284,2024-10-10,Evening,Assault,Highway,Baghmara,Low,Solved
+285,2024-10-11,Afternoon,Robbery,Public Place,Shillong,Medium,Pending
+286,2024-10-12,Evening,Assault,Public Place,Nongpoh,Medium,Pending
+287,2024-10-13,Morning,Fraud,Market,Williamnagar,High,Pending
+288,2024-10-14,Morning,Burglary,Commercial Area,Tura,Low,Under Investigation
+289,2024-10-15,Morning,Fraud,Commercial Area,Williamnagar,Medium,Solved
+290,2024-10-16,Night,Cybercrime,Public Place,Jowai,Medium,Under Investigation
+291,2024-10-17,Morning,Robbery,Highway,Nongpoh,High,Solved
+292,2024-10-18,Evening,Cybercrime,Residential Area,Nongpoh,Medium,Under Investigation
+293,2024-10-19,Morning,Burglary,Highway,Shillong,Low,Pending
+294,2024-10-20,Afternoon,Assault,Residential Area,Jowai,High,Pending
+295,2024-10-21,Afternoon,Burglary,Public Place,Tura,High,Pending
+296,2024-10-22,Night,Theft,Residential Area,Nongpoh,Low,Under Investigation
+297,2024-10-23,Afternoon,Burglary,Commercial Area,Nongpoh,High,Solved
+298,2024-10-24,Evening,Theft,Market,Shillong,Medium,Solved
+299,2024-10-25,Morning,Burglary,Market,Baghmara,Medium,Pending
+300,2024-10-26,Night,Theft,Public Place,Tura,Low,Pending
+301,2024-10-27,Morning,Robbery,Commercial Area,Williamnagar,Medium,Pending
+302,2024-10-28,Morning,Cybercrime,Highway,Jowai,Low,Pending
+303,2024-10-29,Evening,Cybercrime,Commercial Area,Nongpoh,Low,Solved
+304,2024-10-30,Afternoon,Fraud,Market,Nongpoh,Medium,Under Investigation
+305,2024-10-31,Afternoon,Cybercrime,Market,Williamnagar,Low,Under Investigation
+306,2024-11-01,Morning,Assault,Commercial Area,Tura,Medium,Under Investigation
+307,2024-11-02,Night,Burglary,Commercial Area,Baghmara,High,Under Investigation
+308,2024-11-03,Afternoon,Fraud,Market,Nongpoh,High,Pending
+309,2024-11-04,Night,Assault,Highway,Tura,Low,Pending
+310,2024-11-05,Afternoon,Assault,Public Place,Williamnagar,Medium,Pending
+311,2024-11-06,Night,Theft,Public Place,Shillong,Medium,Under Investigation
+312,2024-11-07,Evening,Cybercrime,Commercial Area,Baghmara,High,Pending
+313,2024-11-08,Night,Robbery,Public Place,Jowai,High,Pending
+314,2024-11-09,Evening,Robbery,Market,Nongpoh,Medium,Solved
+315,2024-11-10,Evening,Fraud,Market,Tura,Low,Solved
+316,2024-11-11,Night,Robbery,Commercial Area,Shillong,High,Pending
+317,2024-11-12,Evening,Burglary,Commercial Area,Jowai,Low,Solved
+318,2024-11-13,Morning,Robbery,Commercial Area,Tura,Low,Solved
+319,2024-11-14,Evening,Fraud,Highway,Tura,High,Pending
+320,2024-11-15,Afternoon,Robbery,Public Place,Jowai,Low,Pending
+321,2024-11-16,Night,Burglary,Commercial Area,Shillong,Low,Pending
+322,2024-11-17,Morning,Theft,Residential Area,Williamnagar,Medium,Pending
+323,2024-11-18,Night,Fraud,Residential Area,Shillong,Low,Under Investigation
+324,2024-11-19,Afternoon,Theft,Market,Baghmara,Medium,Under Investigation
+325,2024-11-20,Afternoon,Theft,Public Place,Nongpoh,High,Pending
+326,2024-11-21,Afternoon,Theft,Commercial Area,Jowai,High,Solved
+327,2024-11-22,Evening,Assault,Residential Area,Williamnagar,Medium,Pending
+328,2024-11-23,Evening,Cybercrime,Public Place,Jowai,High,Pending
+329,2024-11-24,Night,Assault,Market,Jowai,Low,Solved
+330,2024-11-25,Night,Cybercrime,Highway,Shillong,Low,Under Investigation
+331,2024-11-26,Morning,Theft,Public Place,Nongpoh,Low,Pending
+332,2024-11-27,Morning,Fraud,Public Place,Baghmara,High,Pending
+333,2024-11-28,Night,Cybercrime,Highway,Tura,Low,Under Investigation
+334,2024-11-29,Evening,Burglary,Public Place,Tura,High,Under Investigation
+335,2024-11-30,Afternoon,Burglary,Market,Jowai,Low,Solved
+336,2024-12-01,Night,Robbery,Market,Nongpoh,Medium,Under Investigation
+337,2024-12-02,Morning,Cybercrime,Highway,Williamnagar,High,Under Investigation
+338,2024-12-03,Evening,Fraud,Commercial Area,Shillong,High,Under Investigation
+339,2024-12-04,Night,Assault,Residential Area,Nongpoh,Low,Solved
+340,2024-12-05,Night,Theft,Commercial Area,Nongpoh,High,Under Investigation
+341,2024-12-06,Evening,Robbery,Public Place,Shillong,High,Under Investigation
+342,2024-12-07,Night,Burglary,Residential Area,Jowai,Medium,Solved
+343,2024-12-08,Evening,Assault,Highway,Nongpoh,Medium,Under Investigation
+344,2024-12-09,Afternoon,Assault,Highway,Tura,Low,Under Investigation
+345,2024-12-10,Evening,Theft,Residential Area,Shillong,Medium,Solved
+346,2024-12-11,Evening,Cybercrime,Market,Williamnagar,Low,Pending
+347,2024-12-12,Evening,Burglary,Residential Area,Baghmara,Low,Solved
+348,2024-12-13,Night,Fraud,Public Place,Jowai,Low,Under Investigation
+349,2024-12-14,Night,Assault,Market,Shillong,High,Under Investigation
+350,2024-12-15,Evening,Theft,Highway,Baghmara,Medium,Under Investigation
+351,2024-12-16,Night,Fraud,Residential Area,Baghmara,Low,Solved
+352,2024-12-17,Morning,Cybercrime,Commercial Area,Williamnagar,Medium,Under Investigation
+353,2024-12-18,Morning,Burglary,Commercial Area,Nongpoh,Low,Under Investigation
+354,2024-12-19,Night,Cybercrime,Public Place,Williamnagar,Medium,Solved
+355,2024-12-20,Night,Assault,Commercial Area,Nongpoh,Medium,Pending
+356,2024-12-21,Evening,Fraud,Residential Area,Nongpoh,Low,Pending
+357,2024-12-22,Afternoon,Fraud,Residential Area,Shillong,High,Under Investigation
+358,2024-12-23,Night,Fraud,Commercial Area,Shillong,Medium,Solved
+359,2024-12-24,Morning,Assault,Residential Area,Jowai,High,Under Investigation
+360,2024-12-25,Evening,Assault,Public Place,Nongpoh,High,Solved
+361,2024-12-26,Night,Cybercrime,Market,Baghmara,Low,Solved
+362,2024-12-27,Morning,Robbery,Public Place,Tura,Low,Pending
+363,2024-12-28,Morning,Cybercrime,Public Place,Jowai,Low,Pending
+364,2024-12-29,Afternoon,Burglary,Residential Area,Shillong,Medium,Solved
+365,2024-12-30,Evening,Theft,Market,Williamnagar,Low,Under Investigation
+366,2024-12-31,Evening,Fraud,Residential Area,Jowai,Low,Pending
+367,2025-01-01,Afternoon,Robbery,Highway,Jowai,Medium,Under Investigation
+368,2025-01-02,Afternoon,Theft,Residential Area,Jowai,Medium,Pending
+369,2025-01-03,Evening,Robbery,Residential Area,Jowai,Low,Pending
+370,2025-01-04,Evening,Cybercrime,Residential Area,Tura,Low,Under Investigation
+371,2025-01-05,Night,Assault,Market,Williamnagar,Low,Pending
+372,2025-01-06,Night,Fraud,Residential Area,Williamnagar,Low,Pending
+373,2025-01-07,Afternoon,Cybercrime,Market,Williamnagar,High,Under Investigation
+374,2025-01-08,Night,Theft,Commercial Area,Nongpoh,High,Pending
+375,2025-01-09,Morning,Theft,Highway,Baghmara,Low,Pending
+376,2025-01-10,Night,Theft,Market,Williamnagar,High,Pending
+377,2025-01-11,Night,Theft,Commercial Area,Jowai,Medium,Under Investigation
+378,2025-01-12,Morning,Theft,Market,Jowai,High,Solved
+379,2025-01-13,Afternoon,Robbery,Market,Williamnagar,High,Under Investigation
+380,2025-01-14,Morning,Cybercrime,Highway,Williamnagar,Low,Solved
+381,2025-01-15,Night,Fraud,Public Place,Jowai,High,Pending
+382,2025-01-16,Afternoon,Assault,Public Place,Nongpoh,High,Solved
+383,2025-01-17,Night,Assault,Market,Shillong,High,Under Investigation
+384,2025-01-18,Morning,Cybercrime,Residential Area,Shillong,High,Under Investigation
+385,2025-01-19,Morning,Cybercrime,Commercial Area,Williamnagar,Medium,Pending
+386,2025-01-20,Night,Assault,Residential Area,Tura,Low,Solved
+387,2025-01-21,Evening,Assault,Residential Area,Williamnagar,Low,Pending
+388,2025-01-22,Evening,Robbery,Market,Williamnagar,Medium,Pending
+389,2025-01-23,Morning,Burglary,Market,Shillong,High,Under Investigation
+390,2025-01-24,Morning,Fraud,Market,Jowai,Medium,Solved
+391,2025-01-25,Evening,Theft,Market,Williamnagar,High,Solved
+392,2025-01-26,Evening,Burglary,Public Place,Jowai,Medium,Solved
+393,2025-01-27,Night,Cybercrime,Market,Jowai,Low,Solved
+394,2025-01-28,Night,Assault,Public Place,Tura,Low,Pending
+395,2025-01-29,Evening,Burglary,Public Place,Jowai,Low,Pending
+396,2025-01-30,Night,Fraud,Market,Shillong,High,Under Investigation
+397,2025-01-31,Night,Cybercrime,Highway,Nongpoh,High,Pending
+398,2025-02-01,Afternoon,Theft,Commercial Area,Nongpoh,Medium,Pending
+399,2025-02-02,Night,Theft,Residential Area,Baghmara,Medium,Under Investigation
+400,2025-02-03,Morning,Fraud,Public Place,Williamnagar,Low,Under Investigation
+401,2025-02-04,Night,Fraud,Commercial Area,Shillong,High,Under Investigation
+402,2025-02-05,Night,Assault,Highway,Jowai,Medium,Pending
+403,2025-02-06,Evening,Theft,Residential Area,Nongpoh,High,Pending
+404,2025-02-07,Morning,Cybercrime,Residential Area,Shillong,High,Under Investigation
+405,2025-02-08,Night,Burglary,Public Place,Nongpoh,Low,Under Investigation
+406,2025-02-09,Night,Cybercrime,Market,Jowai,Low,Under Investigation
+407,2025-02-10,Afternoon,Robbery,Highway,Nongpoh,High,Pending
+408,2025-02-11,Night,Robbery,Public Place,Williamnagar,High,Pending
+409,2025-02-12,Night,Fraud,Highway,Williamnagar,High,Solved
+410,2025-02-13,Afternoon,Assault,Market,Baghmara,High,Pending
+411,2025-02-14,Evening,Robbery,Market,Baghmara,Low,Pending
+412,2025-02-15,Night,Theft,Public Place,Nongpoh,Medium,Pending
+413,2025-02-16,Afternoon,Cybercrime,Market,Shillong,Low,Under Investigation
+414,2025-02-17,Morning,Cybercrime,Commercial Area,Williamnagar,Medium,Pending
+415,2025-02-18,Evening,Fraud,Residential Area,Shillong,High,Under Investigation
+416,2025-02-19,Morning,Burglary,Public Place,Shillong,Medium,Solved
+417,2025-02-20,Morning,Fraud,Highway,Nongpoh,Low,Solved
+418,2025-02-21,Afternoon,Burglary,Commercial Area,Shillong,Low,Under Investigation
+419,2025-02-22,Night,Fraud,Public Place,Williamnagar,High,Under Investigation
+420,2025-02-23,Afternoon,Fraud,Market,Jowai,Low,Under Investigation
+421,2025-02-24,Afternoon,Fraud,Market,Baghmara,High,Pending
+422,2025-02-25,Afternoon,Burglary,Market,Jowai,Low,Solved
+423,2025-02-26,Afternoon,Burglary,Market,Shillong,Low,Under Investigation
+424,2025-02-27,Evening,Fraud,Highway,Jowai,High,Pending
+425,2025-02-28,Night,Robbery,Commercial Area,Williamnagar,Medium,Solved
+426,2025-03-01,Morning,Assault,Residential Area,Williamnagar,Low,Pending
+427,2025-03-02,Morning,Assault,Highway,Shillong,Medium,Solved
+428,2025-03-03,Night,Assault,Highway,Nongpoh,Low,Pending
+429,2025-03-04,Morning,Burglary,Residential Area,Jowai,Low,Solved
+430,2025-03-05,Night,Burglary,Residential Area,Nongpoh,Low,Solved
+431,2025-03-06,Morning,Robbery,Market,Nongpoh,Low,Pending
+432,2025-03-07,Afternoon,Assault,Highway,Tura,Medium,Under Investigation
+433,2025-03-08,Morning,Assault,Public Place,Shillong,Medium,Solved
+434,2025-03-09,Night,Fraud,Residential Area,Baghmara,Low,Under Investigation
+435,2025-03-10,Night,Burglary,Residential Area,Williamnagar,Low,Pending
+436,2025-03-11,Night,Assault,Commercial Area,Williamnagar,Medium,Under Investigation
+437,2025-03-12,Night,Cybercrime,Public Place,Shillong,High,Under Investigation
+438,2025-03-13,Night,Robbery,Public Place,Baghmara,High,Under Investigation
+439,2025-03-14,Evening,Cybercrime,Residential Area,Williamnagar,Medium,Under Investigation
+440,2025-03-15,Evening,Cybercrime,Market,Shillong,Low,Under Investigation
+441,2025-03-16,Morning,Robbery,Commercial Area,Williamnagar,Low,Solved
+442,2025-03-17,Night,Cybercrime,Public Place,Nongpoh,High,Solved
+443,2025-03-18,Morning,Assault,Residential Area,Jowai,High,Solved
+444,2025-03-19,Night,Burglary,Public Place,Jowai,Medium,Pending
+445,2025-03-20,Night,Robbery,Commercial Area,Williamnagar,High,Under Investigation
+446,2025-03-21,Evening,Fraud,Commercial Area,Tura,Medium,Solved
+447,2025-03-22,Evening,Cybercrime,Highway,Baghmara,High,Pending
+448,2025-03-23,Afternoon,Robbery,Residential Area,Baghmara,High,Solved
+449,2025-03-24,Evening,Theft,Commercial Area,Baghmara,High,Solved
+450,2025-03-25,Afternoon,Theft,Highway,Nongpoh,Low,Under Investigation
+451,2025-03-26,Afternoon,Burglary,Highway,Baghmara,Low,Pending
+452,2025-03-27,Afternoon,Assault,Public Place,Jowai,Low,Under Investigation
+453,2025-03-28,Afternoon,Burglary,Public Place,Nongpoh,High,Under Investigation
+454,2025-03-29,Afternoon,Burglary,Highway,Shillong,Medium,Solved
+455,2025-03-30,Morning,Burglary,Public Place,Baghmara,Medium,Under Investigation
+456,2025-03-31,Evening,Burglary,Commercial Area,Baghmara,Medium,Pending
+457,2025-04-01,Afternoon,Fraud,Market,Shillong,Medium,Under Investigation
+458,2025-04-02,Night,Fraud,Commercial Area,Baghmara,Low,Under Investigation
+459,2025-04-03,Evening,Robbery,Highway,Shillong,Low,Under Investigation
+460,2025-04-04,Evening,Theft,Highway,Nongpoh,High,Solved
+461,2025-04-05,Afternoon,Burglary,Commercial Area,Jowai,High,Pending
+462,2025-04-06,Morning,Robbery,Public Place,Shillong,Medium,Solved
+463,2025-04-07,Afternoon,Theft,Public Place,Tura,Low,Solved
+464,2025-04-08,Morning,Cybercrime,Highway,Shillong,Medium,Solved
+465,2025-04-09,Night,Assault,Residential Area,Baghmara,High,Solved
+466,2025-04-10,Evening,Fraud,Public Place,Nongpoh,High,Solved
+467,2025-04-11,Night,Cybercrime,Commercial Area,Williamnagar,Medium,Pending
+468,2025-04-12,Morning,Theft,Public Place,Nongpoh,High,Under Investigation
+469,2025-04-13,Morning,Cybercrime,Commercial Area,Williamnagar,Medium,Solved
+470,2025-04-14,Night,Assault,Highway,Shillong,Low,Solved
+471,2025-04-15,Morning,Theft,Public Place,Jowai,Medium,Pending
+472,2025-04-16,Night,Cybercrime,Commercial Area,Tura,Low,Pending
+473,2025-04-17,Evening,Fraud,Highway,Nongpoh,Low,Under Investigation
+474,2025-04-18,Night,Fraud,Residential Area,Baghmara,High,Pending
+475,2025-04-19,Evening,Robbery,Commercial Area,Williamnagar,High,Under Investigation
+476,2025-04-20,Night,Cybercrime,Residential Area,Baghmara,High,Solved
+477,2025-04-21,Morning,Burglary,Residential Area,Jowai,Medium,Solved
+478,2025-04-22,Night,Cybercrime,Market,Williamnagar,Medium,Under Investigation
+479,2025-04-23,Morning,Theft,Public Place,Nongpoh,High,Pending
+480,2025-04-24,Night,Theft,Commercial Area,Shillong,Medium,Under Investigation
+481,2025-04-25,Night,Cybercrime,Residential Area,Baghmara,High,Pending
+482,2025-04-26,Afternoon,Assault,Market,Jowai,Medium,Solved
+483,2025-04-27,Morning,Fraud,Highway,Nongpoh,Low,Pending
+484,2025-04-28,Afternoon,Theft,Commercial Area,Nongpoh,Low,Under Investigation
+485,2025-04-29,Morning,Fraud,Residential Area,Nongpoh,High,Under Investigation
+486,2025-04-30,Afternoon,Theft,Public Place,Nongpoh,Medium,Solved
+487,2025-05-01,Evening,Robbery,Market,Williamnagar,Medium,Pending
+488,2025-05-02,Night,Burglary,Residential Area,Nongpoh,Low,Pending
+489,2025-05-03,Morning,Theft,Public Place,Baghmara,Low,Pending
+490,2025-05-04,Morning,Fraud,Residential Area,Jowai,High,Solved
+491,2025-05-05,Night,Robbery,Commercial Area,Williamnagar,Low,Pending
+492,2025-05-06,Morning,Theft,Commercial Area,Nongpoh,High,Under Investigation
+493,2025-05-07,Morning,Assault,Commercial Area,Tura,Low,Pending
+494,2025-05-08,Afternoon,Burglary,Market,Tura,Low,Solved
+495,2025-05-09,Morning,Theft,Commercial Area,Jowai,Medium,Pending
+496,2025-05-10,Evening,Robbery,Public Place,Shillong,Low,Pending
+497,2025-05-11,Evening,Assault,Residential Area,Shillong,Low,Under Investigation
+498,2025-05-12,Night,Cybercrime,Highway,Williamnagar,High,Pending
+499,2025-05-13,Morning,Robbery,Public Place,Williamnagar,Low,Under Investigation
+500,2025-05-14,Night,Robbery,Public Place,Williamnagar,High,Under Investigation
+501,2025-05-15,Evening,Assault,Commercial Area,Shillong,Low,Solved
+502,2025-05-16,Morning,Robbery,Market,Tura,Low,Under Investigation
+503,2025-05-17,Morning,Assault,Residential Area,Shillong,High,Under Investigation
+504,2025-05-18,Night,Theft,Market,Baghmara,Medium,Solved
+505,2025-05-19,Evening,Assault,Residential Area,Nongpoh,High,Under Investigation
+506,2025-05-20,Morning,Assault,Residential Area,Williamnagar,High,Solved
+507,2025-05-21,Night,Burglary,Market,Tura,High,Pending
+508,2025-05-22,Evening,Assault,Public Place,Jowai,Medium,Solved
+509,2025-05-23,Night,Assault,Residential Area,Jowai,Low,Under Investigation
+510,2025-05-24,Afternoon,Cybercrime,Market,Nongpoh,High,Solved
+511,2025-05-25,Morning,Theft,Residential Area,Tura,High,Under Investigation
+512,2025-05-26,Afternoon,Burglary,Highway,Shillong,Medium,Pending
+513,2025-05-27,Evening,Cybercrime,Public Place,Shillong,High,Solved
+514,2025-05-28,Afternoon,Fraud,Commercial Area,Baghmara,Low,Pending
+515,2025-05-29,Afternoon,Theft,Residential Area,Baghmara,Medium,Under Investigation
+516,2025-05-30,Evening,Theft,Highway,Shillong,Low,Under Investigation
+517,2025-05-31,Night,Fraud,Commercial Area,Jowai,Low,Pending
+518,2025-06-01,Afternoon,Assault,Commercial Area,Williamnagar,Medium,Solved
+519,2025-06-02,Night,Cybercrime,Residential Area,Jowai,High,Solved
+520,2025-06-03,Afternoon,Robbery,Market,Baghmara,Low,Under Investigation
+521,2025-06-04,Night,Burglary,Residential Area,Nongpoh,Low,Pending
+522,2025-06-05,Evening,Robbery,Highway,Shillong,Low,Pending
+523,2025-06-06,Afternoon,Fraud,Commercial Area,Baghmara,Low,Solved
+524,2025-06-07,Evening,Theft,Residential Area,Baghmara,Medium,Solved
+525,2025-06-08,Afternoon,Theft,Market,Williamnagar,Medium,Solved
+526,2025-06-09,Evening,Burglary,Residential Area,Shillong,Low,Pending
+527,2025-06-10,Evening,Theft,Public Place,Williamnagar,High,Solved
+528,2025-06-11,Afternoon,Theft,Market,Shillong,Low,Solved
+529,2025-06-12,Afternoon,Burglary,Highway,Williamnagar,High,Under Investigation
+530,2025-06-13,Afternoon,Cybercrime,Commercial Area,Jowai,Low,Solved
+531,2025-06-14,Morning,Cybercrime,Residential Area,Nongpoh,High,Solved
+532,2025-06-15,Night,Burglary,Market,Nongpoh,Low,Pending
+533,2025-06-16,Morning,Fraud,Public Place,Shillong,High,Pending
+534,2025-06-17,Morning,Theft,Market,Tura,Low,Under Investigation
+535,2025-06-18,Evening,Theft,Public Place,Baghmara,Low,Solved
+536,2025-06-19,Afternoon,Fraud,Highway,Baghmara,High,Under Investigation
+537,2025-06-20,Night,Cybercrime,Commercial Area,Shillong,Medium,Pending
+538,2025-06-21,Evening,Assault,Highway,Williamnagar,High,Under Investigation
+539,2025-06-22,Morning,Assault,Residential Area,Tura,Medium,Pending
+540,2025-06-23,Afternoon,Assault,Market,Jowai,Low,Under Investigation
+541,2025-06-24,Evening,Cybercrime,Public Place,Williamnagar,High,Under Investigation
+542,2025-06-25,Afternoon,Cybercrime,Public Place,Williamnagar,High,Solved
+543,2025-06-26,Evening,Fraud,Market,Shillong,High,Under Investigation
+544,2025-06-27,Afternoon,Theft,Market,Shillong,Medium,Solved
+545,2025-06-28,Morning,Fraud,Residential Area,Baghmara,Medium,Solved
+546,2025-06-29,Night,Fraud,Highway,Shillong,Low,Solved
+547,2025-06-30,Morning,Cybercrime,Public Place,Shillong,Medium,Solved
+548,2025-07-01,Night,Assault,Residential Area,Shillong,Medium,Under Investigation
+549,2025-07-02,Afternoon,Robbery,Highway,Baghmara,Low,Pending
+550,2025-07-03,Evening,Theft,Residential Area,Jowai,High,Pending
+551,2025-07-04,Morning,Cybercrime,Public Place,Jowai,High,Pending
+552,2025-07-05,Night,Assault,Market,Shillong,Low,Under Investigation
+553,2025-07-06,Morning,Robbery,Market,Baghmara,High,Solved
+554,2025-07-07,Night,Robbery,Highway,Jowai,Medium,Pending
+555,2025-07-08,Morning,Cybercrime,Commercial Area,Williamnagar,Low,Under Investigation
+556,2025-07-09,Night,Burglary,Highway,Jowai,Low,Solved
+557,2025-07-10,Night,Theft,Commercial Area,Jowai,Low,Pending
+558,2025-07-11,Afternoon,Robbery,Residential Area,Baghmara,High,Solved
+559,2025-07-12,Night,Cybercrime,Residential Area,Williamnagar,Low,Pending
+560,2025-07-13,Afternoon,Cybercrime,Public Place,Baghmara,Low,Pending
+561,2025-07-14,Night,Assault,Commercial Area,Shillong,Low,Pending
+562,2025-07-15,Evening,Burglary,Public Place,Nongpoh,High,Solved
+563,2025-07-16,Evening,Theft,Market,Jowai,Medium,Under Investigation
+564,2025-07-17,Evening,Fraud,Commercial Area,Nongpoh,Low,Solved
+565,2025-07-18,Night,Assault,Highway,Baghmara,Medium,Pending
+566,2025-07-19,Afternoon,Robbery,Market,Baghmara,High,Solved
+567,2025-07-20,Afternoon,Robbery,Market,Baghmara,High,Under Investigation
+568,2025-07-21,Night,Assault,Highway,Nongpoh,High,Solved
+569,2025-07-22,Evening,Cybercrime,Market,Baghmara,High,Under Investigation
+570,2025-07-23,Evening,Robbery,Commercial Area,Shillong,Medium,Under Investigation
+571,2025-07-24,Afternoon,Burglary,Public Place,Baghmara,Low,Solved
+572,2025-07-25,Evening,Theft,Market,Tura,High,Pending
+573,2025-07-26,Morning,Burglary,Commercial Area,Nongpoh,High,Under Investigation
+574,2025-07-27,Afternoon,Robbery,Residential Area,Tura,Medium,Solved
+575,2025-07-28,Evening,Fraud,Commercial Area,Baghmara,Medium,Under Investigation
+576,2025-07-29,Afternoon,Theft,Public Place,Shillong,High,Pending
+577,2025-07-30,Morning,Theft,Commercial Area,Jowai,Low,Solved
+578,2025-07-31,Afternoon,Assault,Highway,Williamnagar,Low,Solved
+579,2025-08-01,Afternoon,Assault,Public Place,Williamnagar,High,Solved
+580,2025-08-02,Afternoon,Fraud,Residential Area,Baghmara,Medium,Pending
+581,2025-08-03,Afternoon,Cybercrime,Highway,Shillong,High,Under Investigation
+582,2025-08-04,Morning,Theft,Commercial Area,Nongpoh,High,Solved
+583,2025-08-05,Night,Fraud,Public Place,Tura,Medium,Under Investigation
+584,2025-08-06,Afternoon,Assault,Residential Area,Tura,High,Under Investigation
+585,2025-08-07,Afternoon,Assault,Highway,Tura,High,Pending
+586,2025-08-08,Evening,Theft,Residential Area,Nongpoh,High,Solved
+587,2025-08-09,Afternoon,Burglary,Commercial Area,Williamnagar,Medium,Under Investigation
+588,2025-08-10,Evening,Robbery,Residential Area,Shillong,Low,Solved
+589,2025-08-11,Night,Assault,Market,Nongpoh,Low,Solved
+590,2025-08-12,Morning,Cybercrime,Highway,Tura,Medium,Pending
+591,2025-08-13,Morning,Cybercrime,Residential Area,Baghmara,Low,Solved
+592,2025-08-14,Night,Assault,Commercial Area,Jowai,High,Solved
+593,2025-08-15,Morning,Burglary,Commercial Area,Nongpoh,Low,Under Investigation
+594,2025-08-16,Night,Burglary,Residential Area,Nongpoh,High,Pending
+595,2025-08-17,Night,Fraud,Commercial Area,Shillong,Low,Solved
+596,2025-08-18,Night,Cybercrime,Public Place,Shillong,Medium,Under Investigation
+597,2025-08-19,Morning,Fraud,Public Place,Nongpoh,Low,Pending
+598,2025-08-20,Evening,Cybercrime,Public Place,Tura,Low,Pending
+599,2025-08-21,Night,Robbery,Market,Jowai,Low,Under Investigation
+600,2025-08-22,Afternoon,Robbery,Residential Area,Shillong,Medium,Under Investigation
+601,2025-08-23,Morning,Theft,Market,Tura,Low,Under Investigation
+602,2025-08-24,Night,Fraud,Commercial Area,Baghmara,Medium,Under Investigation
+603,2025-08-25,Night,Assault,Market,Shillong,High,Under Investigation
+604,2025-08-26,Afternoon,Fraud,Commercial Area,Tura,Low,Solved
+605,2025-08-27,Evening,Assault,Commercial Area,Tura,Medium,Solved
+606,2025-08-28,Evening,Burglary,Highway,Jowai,Medium,Pending
+607,2025-08-29,Evening,Fraud,Public Place,Jowai,Low,Solved
+608,2025-08-30,Night,Burglary,Commercial Area,Baghmara,High,Solved
+609,2025-08-31,Night,Robbery,Highway,Tura,Medium,Solved
+610,2025-09-01,Night,Robbery,Public Place,Williamnagar,Low,Under Investigation
+611,2025-09-02,Morning,Theft,Commercial Area,Tura,High,Pending
+612,2025-09-03,Afternoon,Fraud,Commercial Area,Jowai,Medium,Pending
+613,2025-09-04,Night,Burglary,Market,Williamnagar,Medium,Pending
+614,2025-09-05,Afternoon,Assault,Market,Shillong,High,Pending
+615,2025-09-06,Afternoon,Robbery,Public Place,Shillong,High,Solved
+616,2025-09-07,Evening,Robbery,Commercial Area,Nongpoh,Low,Solved
+617,2025-09-08,Morning,Assault,Residential Area,Jowai,Low,Under Investigation
+618,2025-09-09,Night,Burglary,Market,Nongpoh,Medium,Pending
+619,2025-09-10,Evening,Burglary,Public Place,Williamnagar,High,Solved
+620,2025-09-11,Evening,Fraud,Commercial Area,Jowai,High,Solved
+621,2025-09-12,Night,Fraud,Commercial Area,Baghmara,High,Under Investigation
+622,2025-09-13,Afternoon,Cybercrime,Residential Area,Tura,Medium,Under Investigation
+623,2025-09-14,Evening,Cybercrime,Public Place,Baghmara,High,Under Investigation
+624,2025-09-15,Afternoon,Theft,Commercial Area,Williamnagar,High,Solved
+625,2025-09-16,Morning,Robbery,Market,Jowai,Medium,Solved
+626,2025-09-17,Afternoon,Fraud,Residential Area,Williamnagar,Low,Under Investigation
+627,2025-09-18,Morning,Burglary,Public Place,Tura,Low,Pending
+628,2025-09-19,Afternoon,Assault,Residential Area,Shillong,Medium,Under Investigation
+629,2025-09-20,Evening,Burglary,Market,Shillong,High,Under Investigation
+630,2025-09-21,Evening,Robbery,Public Place,Williamnagar,Medium,Under Investigation
+631,2025-09-22,Morning,Cybercrime,Residential Area,Nongpoh,Low,Under Investigation
+632,2025-09-23,Night,Burglary,Highway,Jowai,Low,Solved
+633,2025-09-24,Morning,Theft,Market,Jowai,Medium,Pending
+634,2025-09-25,Morning,Robbery,Market,Shillong,Medium,Under Investigation
+635,2025-09-26,Afternoon,Cybercrime,Market,Baghmara,Low,Pending
+636,2025-09-27,Afternoon,Assault,Highway,Tura,Medium,Pending
+637,2025-09-28,Morning,Cybercrime,Highway,Baghmara,Low,Pending
+638,2025-09-29,Evening,Theft,Commercial Area,Baghmara,Medium,Under Investigation
+639,2025-09-30,Afternoon,Robbery,Residential Area,Williamnagar,Medium,Solved
+640,2025-10-01,Night,Assault,Commercial Area,Shillong,Medium,Under Investigation
+641,2025-10-02,Afternoon,Theft,Residential Area,Shillong,Low,Pending
+642,2025-10-03,Afternoon,Cybercrime,Highway,Shillong,Medium,Pending
+643,2025-10-04,Night,Theft,Highway,Williamnagar,Low,Solved
+644,2025-10-05,Morning,Robbery,Commercial Area,Nongpoh,Low,Under Investigation
+645,2025-10-06,Night,Fraud,Public Place,Baghmara,Medium,Pending
+646,2025-10-07,Morning,Theft,Commercial Area,Williamnagar,Medium,Solved
+647,2025-10-08,Morning,Theft,Residential Area,Jowai,Low,Pending
+648,2025-10-09,Morning,Cybercrime,Commercial Area,Tura,Low,Solved
+649,2025-10-10,Night,Cybercrime,Market,Nongpoh,High,Solved
+650,2025-10-11,Morning,Assault,Residential Area,Jowai,Low,Under Investigation
+651,2025-10-12,Evening,Cybercrime,Residential Area,Baghmara,High,Pending
+652,2025-10-13,Night,Burglary,Public Place,Shillong,High,Under Investigation
+653,2025-10-14,Evening,Robbery,Highway,Baghmara,High,Pending
+654,2025-10-15,Morning,Robbery,Residential Area,Williamnagar,Medium,Under Investigation
+655,2025-10-16,Afternoon,Fraud,Highway,Tura,Medium,Pending
+656,2025-10-17,Morning,Fraud,Commercial Area,Williamnagar,Low,Under Investigation
+657,2025-10-18,Evening,Robbery,Market,Nongpoh,High,Solved
+658,2025-10-19,Evening,Fraud,Public Place,Nongpoh,Medium,Pending
+659,2025-10-20,Night,Assault,Highway,Tura,Medium,Pending
+660,2025-10-21,Afternoon,Cybercrime,Residential Area,Jowai,Medium,Solved
+661,2025-10-22,Night,Robbery,Highway,Jowai,Medium,Under Investigation
+662,2025-10-23,Evening,Fraud,Residential Area,Nongpoh,Medium,Pending
+663,2025-10-24,Morning,Robbery,Highway,Nongpoh,High,Pending
+664,2025-10-25,Afternoon,Burglary,Residential Area,Shillong,High,Under Investigation
+665,2025-10-26,Morning,Theft,Commercial Area,Jowai,High,Solved
+666,2025-10-27,Morning,Cybercrime,Residential Area,Tura,High,Under Investigation
+667,2025-10-28,Afternoon,Robbery,Residential Area,Jowai,Low,Under Investigation
+668,2025-10-29,Night,Theft,Market,Shillong,High,Under Investigation
+669,2025-10-30,Morning,Fraud,Residential Area,Williamnagar,Medium,Pending
+670,2025-10-31,Evening,Theft,Market,Nongpoh,High,Solved
+671,2025-11-01,Morning,Cybercrime,Public Place,Nongpoh,Low,Solved
+672,2025-11-02,Afternoon,Robbery,Market,Shillong,Medium,Under Investigation
+673,2025-11-03,Afternoon,Burglary,Commercial Area,Tura,High,Pending
+674,2025-11-04,Afternoon,Fraud,Market,Nongpoh,High,Under Investigation
+675,2025-11-05,Night,Robbery,Public Place,Baghmara,High,Pending
+676,2025-11-06,Morning,Cybercrime,Commercial Area,Nongpoh,Medium,Pending
+677,2025-11-07,Night,Fraud,Highway,Baghmara,Medium,Pending
+678,2025-11-08,Night,Assault,Highway,Shillong,Low,Pending
+679,2025-11-09,Afternoon,Theft,Market,Shillong,Medium,Solved
+680,2025-11-10,Afternoon,Cybercrime,Market,Nongpoh,Medium,Pending
+681,2025-11-11,Night,Assault,Public Place,Jowai,High,Pending
+682,2025-11-12,Morning,Robbery,Public Place,Baghmara,Medium,Under Investigation
+683,2025-11-13,Evening,Burglary,Residential Area,Tura,High,Under Investigation
+684,2025-11-14,Night,Fraud,Public Place,Nongpoh,High,Solved
+685,2025-11-15,Morning,Theft,Residential Area,Tura,Medium,Under Investigation
+686,2025-11-16,Afternoon,Fraud,Commercial Area,Nongpoh,Low,Pending
+687,2025-11-17,Afternoon,Robbery,Market,Jowai,Low,Under Investigation
+688,2025-11-18,Morning,Fraud,Commercial Area,Jowai,Medium,Solved
+689,2025-11-19,Evening,Theft,Public Place,Jowai,Low,Under Investigation
+690,2025-11-20,Afternoon,Robbery,Commercial Area,Williamnagar,High,Under Investigation
+691,2025-11-21,Afternoon,Fraud,Commercial Area,Jowai,High,Solved
+692,2025-11-22,Afternoon,Burglary,Commercial Area,Shillong,Medium,Solved
+693,2025-11-23,Morning,Cybercrime,Public Place,Shillong,Low,Pending
+694,2025-11-24,Night,Robbery,Commercial Area,Williamnagar,Low,Under Investigation
+695,2025-11-25,Afternoon,Cybercrime,Residential Area,Baghmara,High,Pending
+696,2025-11-26,Night,Robbery,Public Place,Tura,Medium,Under Investigation
+697,2025-11-27,Evening,Burglary,Commercial Area,Nongpoh,Low,Under Investigation
+698,2025-11-28,Afternoon,Cybercrime,Public Place,Nongpoh,Medium,Pending
+699,2025-11-29,Afternoon,Assault,Highway,Williamnagar,Low,Under Investigation
+700,2025-11-30,Evening,Theft,Residential Area,Shillong,High,Under Investigation
+701,2025-12-01,Afternoon,Assault,Commercial Area,Nongpoh,High,Under Investigation
+702,2025-12-02,Night,Fraud,Highway,Shillong,Medium,Solved
+703,2025-12-03,Morning,Burglary,Highway,Baghmara,High,Pending
+704,2025-12-04,Night,Assault,Public Place,Tura,Low,Solved
+705,2025-12-05,Morning,Robbery,Highway,Baghmara,High,Pending
+706,2025-12-06,Morning,Fraud,Residential Area,Williamnagar,Medium,Pending
+707,2025-12-07,Night,Fraud,Residential Area,Jowai,Medium,Under Investigation
+708,2025-12-08,Night,Assault,Market,Jowai,Medium,Pending
+709,2025-12-09,Night,Assault,Residential Area,Jowai,Low,Solved
+710,2025-12-10,Night,Burglary,Highway,Baghmara,Low,Solved
+711,2025-12-11,Evening,Theft,Residential Area,Nongpoh,Low,Solved
+712,2025-12-12,Afternoon,Assault,Public Place,Tura,Low,Pending
+713,2025-12-13,Morning,Assault,Market,Jowai,Low,Solved
+714,2025-12-14,Night,Cybercrime,Highway,Williamnagar,High,Pending
+715,2025-12-15,Night,Robbery,Market,Williamnagar,Low,Solved
+716,2025-12-16,Night,Cybercrime,Highway,Jowai,Low,Solved
+717,2025-12-17,Evening,Cybercrime,Public Place,Jowai,High,Pending
+718,2025-12-18,Night,Fraud,Market,Tura,Low,Solved
+719,2025-12-19,Night,Theft,Commercial Area,Jowai,Medium,Under Investigation
+720,2025-12-20,Night,Robbery,Highway,Tura,Low,Pending
+721,2025-12-21,Afternoon,Burglary,Commercial Area,Williamnagar,Low,Pending
+722,2025-12-22,Evening,Burglary,Market,Jowai,Medium,Pending
+723,2025-12-23,Night,Assault,Commercial Area,Baghmara,Medium,Under Investigation
+724,2025-12-24,Morning,Assault,Commercial Area,Baghmara,Medium,Pending
+725,2025-12-25,Morning,Burglary,Market,Williamnagar,Medium,Solved
+726,2025-12-26,Morning,Assault,Public Place,Tura,Low,Solved
+727,2025-12-27,Evening,Theft,Commercial Area,Baghmara,Medium,Solved
+728,2025-12-28,Evening,Cybercrime,Commercial Area,Tura,Medium,Pending
+729,2025-12-29,Morning,Assault,Public Place,Baghmara,High,Solved
+730,2025-12-30,Night,Fraud,Commercial Area,Baghmara,Medium,Pending
+731,2025-12-31,Evening,Assault,Commercial Area,Tura,Medium,Solved
+732,2026-01-01,Morning,Robbery,Commercial Area,Nongpoh,High,Under Investigation
+733,2026-01-02,Morning,Theft,Residential Area,Baghmara,High,Under Investigation
+734,2026-01-03,Night,Robbery,Public Place,Jowai,Low,Under Investigation
+735,2026-01-04,Afternoon,Robbery,Commercial Area,Williamnagar,High,Under Investigation
+736,2026-01-05,Evening,Fraud,Public Place,Nongpoh,Low,Pending
+737,2026-01-06,Night,Theft,Highway,Tura,High,Solved
+738,2026-01-07,Morning,Theft,Highway,Nongpoh,High,Under Investigation
+739,2026-01-08,Morning,Theft,Commercial Area,Shillong,Low,Pending
+740,2026-01-09,Night,Theft,Public Place,Shillong,High,Under Investigation
+741,2026-01-10,Evening,Theft,Public Place,Baghmara,Low,Under Investigation
+742,2026-01-11,Afternoon,Fraud,Public Place,Baghmara,High,Pending
+743,2026-01-12,Afternoon,Assault,Residential Area,Jowai,Medium,Pending
+744,2026-01-13,Morning,Robbery,Highway,Williamnagar,High,Solved
+745,2026-01-14,Evening,Theft,Public Place,Nongpoh,Low,Solved
+746,2026-01-15,Afternoon,Assault,Public Place,Shillong,High,Under Investigation
+747,2026-01-16,Evening,Assault,Residential Area,Baghmara,Low,Under Investigation
+748,2026-01-17,Evening,Robbery,Residential Area,Williamnagar,Low,Solved
+749,2026-01-18,Morning,Fraud,Public Place,Nongpoh,Medium,Solved
+750,2026-01-19,Afternoon,Burglary,Market,Baghmara,Medium,Pending
+751,2026-01-20,Night,Burglary,Public Place,Baghmara,Low,Solved
+752,2026-01-21,Morning,Assault,Public Place,Shillong,High,Solved
+753,2026-01-22,Afternoon,Cybercrime,Residential Area,Shillong,Low,Under Investigation
+754,2026-01-23,Afternoon,Cybercrime,Residential Area,Baghmara,Low,Solved
+755,2026-01-24,Afternoon,Robbery,Public Place,Tura,High,Under Investigation
+756,2026-01-25,Afternoon,Burglary,Public Place,Baghmara,High,Solved
+757,2026-01-26,Afternoon,Assault,Public Place,Williamnagar,High,Pending
+758,2026-01-27,Evening,Fraud,Residential Area,Baghmara,High,Solved
+759,2026-01-28,Morning,Burglary,Public Place,Jowai,Low,Solved
+760,2026-01-29,Evening,Assault,Public Place,Jowai,Low,Solved
+761,2026-01-30,Night,Assault,Commercial Area,Jowai,Medium,Under Investigation
+762,2026-01-31,Afternoon,Theft,Market,Tura,Low,Pending
+763,2026-02-01,Morning,Fraud,Highway,Tura,High,Solved
+764,2026-02-02,Afternoon,Theft,Market,Baghmara,Medium,Under Investigation
+765,2026-02-03,Morning,Robbery,Commercial Area,Jowai,High,Pending
+766,2026-02-04,Evening,Theft,Highway,Tura,Low,Under Investigation
+767,2026-02-05,Morning,Theft,Public Place,Shillong,Medium,Under Investigation
+768,2026-02-06,Night,Burglary,Commercial Area,Baghmara,High,Pending
+769,2026-02-07,Night,Cybercrime,Public Place,Williamnagar,Medium,Solved
+770,2026-02-08,Morning,Assault,Residential Area,Nongpoh,Medium,Under Investigation
+771,2026-02-09,Morning,Fraud,Commercial Area,Baghmara,Low,Under Investigation
+772,2026-02-10,Morning,Theft,Residential Area,Nongpoh,High,Solved
+773,2026-02-11,Morning,Fraud,Commercial Area,Jowai,Medium,Solved
+774,2026-02-12,Night,Cybercrime,Commercial Area,Nongpoh,Medium,Pending
+775,2026-02-13,Afternoon,Cybercrime,Residential Area,Jowai,High,Pending
+776,2026-02-14,Morning,Theft,Highway,Shillong,Medium,Pending
+777,2026-02-15,Morning,Robbery,Market,Nongpoh,Medium,Solved
+778,2026-02-16,Night,Theft,Public Place,Baghmara,Medium,Under Investigation
+779,2026-02-17,Night,Burglary,Commercial Area,Jowai,High,Under Investigation
+780,2026-02-18,Evening,Assault,Public Place,Baghmara,High,Pending
+781,2026-02-19,Morning,Robbery,Residential Area,Tura,High,Solved
+782,2026-02-20,Evening,Theft,Public Place,Jowai,High,Under Investigation
+783,2026-02-21,Night,Fraud,Residential Area,Nongpoh,Low,Pending
+784,2026-02-22,Night,Robbery,Public Place,Jowai,Medium,Under Investigation
+785,2026-02-23,Afternoon,Robbery,Market,Baghmara,High,Under Investigation
+786,2026-02-24,Morning,Theft,Market,Shillong,Medium,Solved
+787,2026-02-25,Evening,Robbery,Market,Jowai,Medium,Solved
+788,2026-02-26,Night,Fraud,Market,Nongpoh,Low,Under Investigation
+789,2026-02-27,Night,Cybercrime,Market,Tura,High,Pending
+790,2026-02-28,Evening,Robbery,Market,Williamnagar,High,Solved
+791,2026-03-01,Afternoon,Cybercrime,Residential Area,Shillong,Medium,Under Investigation
+792,2026-03-02,Night,Fraud,Commercial Area,Tura,High,Solved
+793,2026-03-03,Morning,Theft,Public Place,Jowai,Medium,Solved
+794,2026-03-04,Night,Assault,Market,Baghmara,Medium,Solved
+795,2026-03-05,Morning,Robbery,Residential Area,Baghmara,Low,Under Investigation
+796,2026-03-06,Evening,Assault,Residential Area,Nongpoh,Low,Pending
+797,2026-03-07,Morning,Fraud,Residential Area,Baghmara,Low,Pending
+798,2026-03-08,Evening,Robbery,Commercial Area,Shillong,Medium,Pending
+799,2026-03-09,Morning,Cybercrime,Public Place,Baghmara,High,Solved
+800,2026-03-10,Evening,Burglary,Commercial Area,Nongpoh,Low,Under Investigation
+801,2026-03-11,Morning,Assault,Highway,Williamnagar,High,Solved
+802,2026-03-12,Afternoon,Robbery,Residential Area,Jowai,Low,Pending
+803,2026-03-13,Morning,Assault,Highway,Jowai,Low,Pending
+804,2026-03-14,Morning,Robbery,Market,Baghmara,Medium,Under Investigation
+805,2026-03-15,Afternoon,Theft,Market,Tura,Low,Solved
+806,2026-03-16,Night,Cybercrime,Commercial Area,Jowai,Low,Pending
+807,2026-03-17,Night,Assault,Public Place,Williamnagar,Medium,Under Investigation
+808,2026-03-18,Morning,Burglary,Highway,Baghmara,High,Solved
+809,2026-03-19,Afternoon,Burglary,Public Place,Nongpoh,Low,Solved
+810,2026-03-20,Morning,Fraud,Commercial Area,Williamnagar,Medium,Pending
+811,2026-03-21,Evening,Robbery,Market,Baghmara,Low,Pending
+812,2026-03-22,Evening,Assault,Public Place,Williamnagar,Medium,Solved
+813,2026-03-23,Morning,Fraud,Public Place,Jowai,High,Solved
+814,2026-03-24,Night,Assault,Market,Nongpoh,High,Pending
+815,2026-03-25,Night,Robbery,Highway,Baghmara,Medium,Solved
+816,2026-03-26,Morning,Burglary,Market,Shillong,Medium,Pending
+817,2026-03-27,Morning,Theft,Public Place,Nongpoh,Medium,Solved
+818,2026-03-28,Evening,Burglary,Highway,Shillong,High,Pending
+819,2026-03-29,Night,Fraud,Highway,Williamnagar,Low,Under Investigation
+820,2026-03-30,Morning,Cybercrime,Market,Tura,High,Pending
+821,2026-03-31,Evening,Theft,Public Place,Nongpoh,Medium,Pending
+822,2026-04-01,Night,Fraud,Commercial Area,Williamnagar,Medium,Under Investigation
+823,2026-04-02,Afternoon,Robbery,Public Place,Shillong,High,Solved
+824,2026-04-03,Evening,Theft,Residential Area,Jowai,Medium,Under Investigation
+825,2026-04-04,Night,Fraud,Commercial Area,Jowai,High,Pending
+826,2026-04-05,Night,Robbery,Highway,Tura,Medium,Solved
+827,2026-04-06,Evening,Burglary,Commercial Area,Nongpoh,Low,Under Investigation
+828,2026-04-07,Afternoon,Cybercrime,Highway,Nongpoh,Low,Solved
+829,2026-04-08,Evening,Robbery,Highway,Nongpoh,Medium,Solved
+830,2026-04-09,Night,Assault,Commercial Area,Williamnagar,High,Under Investigation
+831,2026-04-10,Morning,Robbery,Highway,Tura,Low,Solved
+832,2026-04-11,Morning,Robbery,Highway,Nongpoh,High,Under Investigation
+833,2026-04-12,Evening,Cybercrime,Residential Area,Williamnagar,Medium,Pending
+834,2026-04-13,Night,Assault,Public Place,Jowai,High,Solved
+835,2026-04-14,Morning,Fraud,Public Place,Shillong,Low,Pending
+836,2026-04-15,Night,Fraud,Residential Area,Williamnagar,High,Pending
+837,2026-04-16,Evening,Robbery,Commercial Area,Jowai,High,Solved
+838,2026-04-17,Morning,Assault,Market,Jowai,Medium,Under Investigation
+839,2026-04-18,Night,Assault,Market,Shillong,Medium,Solved
+840,2026-04-19,Morning,Cybercrime,Market,Jowai,Medium,Pending
+841,2026-04-20,Evening,Burglary,Residential Area,Tura,Low,Pending
+842,2026-04-21,Night,Fraud,Residential Area,Shillong,Low,Under Investigation
+843,2026-04-22,Morning,Cybercrime,Highway,Jowai,Medium,Solved
+844,2026-04-23,Evening,Theft,Market,Baghmara,Medium,Pending
+845,2026-04-24,Morning,Fraud,Commercial Area,Williamnagar,Low,Pending
+846,2026-04-25,Morning,Cybercrime,Commercial Area,Jowai,Low,Pending
+847,2026-04-26,Afternoon,Fraud,Market,Tura,Low,Under Investigation
+848,2026-04-27,Afternoon,Burglary,Market,Nongpoh,Low,Pending
+849,2026-04-28,Evening,Theft,Market,Jowai,Medium,Pending
+850,2026-04-29,Afternoon,Burglary,Residential Area,Nongpoh,Low,Solved
+851,2026-04-30,Evening,Theft,Residential Area,Baghmara,Medium,Solved
+852,2026-05-01,Afternoon,Robbery,Residential Area,Jowai,High,Pending
+853,2026-05-02,Morning,Cybercrime,Public Place,Shillong,High,Pending
+854,2026-05-03,Evening,Theft,Commercial Area,Nongpoh,Low,Solved
+855,2026-05-04,Evening,Burglary,Commercial Area,Baghmara,High,Under Investigation
+856,2026-05-05,Morning,Fraud,Highway,Shillong,High,Under Investigation
+857,2026-05-06,Evening,Theft,Residential Area,Shillong,High,Under Investigation
+858,2026-05-07,Evening,Cybercrime,Public Place,Shillong,Low,Under Investigation
+859,2026-05-08,Afternoon,Theft,Public Place,Shillong,Low,Under Investigation
+860,2026-05-09,Evening,Assault,Commercial Area,Jowai,High,Under Investigation
+861,2026-05-10,Night,Fraud,Residential Area,Williamnagar,Medium,Under Investigation
+862,2026-05-11,Morning,Cybercrime,Highway,Jowai,High,Under Investigation
+863,2026-05-12,Afternoon,Cybercrime,Residential Area,Jowai,Low,Solved
+864,2026-05-13,Afternoon,Robbery,Market,Baghmara,Low,Under Investigation
+865,2026-05-14,Night,Burglary,Residential Area,Baghmara,Low,Under Investigation
+866,2026-05-15,Morning,Robbery,Market,Williamnagar,High,Under Investigation
+867,2026-05-16,Morning,Cybercrime,Market,Baghmara,Medium,Pending
+868,2026-05-17,Afternoon,Fraud,Highway,Tura,Low,Solved
+869,2026-05-18,Evening,Theft,Commercial Area,Williamnagar,Low,Solved
+870,2026-05-19,Afternoon,Theft,Residential Area,Baghmara,High,Solved
+871,2026-05-20,Morning,Fraud,Market,Williamnagar,Medium,Under Investigation
+872,2026-05-21,Night,Cybercrime,Residential Area,Jowai,High,Under Investigation
+873,2026-05-22,Afternoon,Theft,Commercial Area,Jowai,Low,Pending
+874,2026-05-23,Morning,Theft,Commercial Area,Williamnagar,Medium,Solved
+875,2026-05-24,Afternoon,Theft,Public Place,Tura,Medium,Under Investigation
+876,2026-05-25,Evening,Burglary,Commercial Area,Tura,Low,Solved
+877,2026-05-26,Afternoon,Burglary,Highway,Williamnagar,Medium,Pending
+878,2026-05-27,Afternoon,Assault,Market,Baghmara,Medium,Pending
+879,2026-05-28,Morning,Robbery,Public Place,Nongpoh,High,Pending
+880,2026-05-29,Morning,Fraud,Highway,Tura,Low,Solved
+881,2026-05-30,Morning,Fraud,Residential Area,Shillong,Low,Under Investigation
+882,2026-05-31,Afternoon,Fraud,Market,Jowai,Low,Under Investigation
+883,2026-06-01,Evening,Assault,Commercial Area,Williamnagar,Low,Pending
+884,2026-06-02,Night,Burglary,Market,Shillong,Low,Under Investigation
+885,2026-06-03,Night,Cybercrime,Residential Area,Williamnagar,Medium,Pending
+886,2026-06-04,Morning,Cybercrime,Public Place,Jowai,High,Solved
+887,2026-06-05,Morning,Assault,Public Place,Jowai,Low,Pending
+888,2026-06-06,Afternoon,Cybercrime,Public Place,Tura,High,Solved
+889,2026-06-07,Night,Fraud,Commercial Area,Tura,High,Pending
+890,2026-06-08,Morning,Robbery,Highway,Shillong,Medium,Under Investigation
+891,2026-06-09,Evening,Theft,Highway,Williamnagar,Low,Under Investigation
+892,2026-06-10,Evening,Burglary,Market,Jowai,Medium,Pending
+893,2026-06-11,Morning,Burglary,Commercial Area,Shillong,Low,Under Investigation
+894,2026-06-12,Morning,Assault,Public Place,Nongpoh,Medium,Under Investigation
+895,2026-06-13,Night,Burglary,Public Place,Shillong,High,Under Investigation
+896,2026-06-14,Night,Fraud,Residential Area,Baghmara,Low,Solved
+897,2026-06-15,Afternoon,Cybercrime,Residential Area,Shillong,High,Under Investigation
+898,2026-06-16,Night,Fraud,Public Place,Baghmara,High,Solved
+899,2026-06-17,Evening,Assault,Public Place,Baghmara,Medium,Pending
+900,2026-06-18,Evening,Fraud,Commercial Area,Baghmara,Low,Under Investigation
+901,2026-06-19,Morning,Cybercrime,Highway,Nongpoh,High,Under Investigation
+902,2026-06-20,Night,Robbery,Residential Area,Shillong,Medium,Under Investigation
+903,2026-06-21,Afternoon,Assault,Highway,Shillong,Low,Pending
+904,2026-06-22,Evening,Robbery,Commercial Area,Nongpoh,Low,Solved
+905,2026-06-23,Evening,Theft,Public Place,Jowai,High,Solved
+906,2026-06-24,Afternoon,Robbery,Highway,Tura,Low,Under Investigation
+907,2026-06-25,Afternoon,Theft,Public Place,Shillong,High,Pending
+908,2026-06-26,Evening,Theft,Public Place,Tura,Low,Pending
+909,2026-06-27,Evening,Robbery,Market,Williamnagar,Medium,Pending
+910,2026-06-28,Afternoon,Assault,Highway,Williamnagar,High,Pending
+911,2026-06-29,Evening,Cybercrime,Highway,Nongpoh,High,Pending
+912,2026-06-30,Morning,Fraud,Public Place,Williamnagar,Low,Solved
+913,2026-07-01,Morning,Fraud,Commercial Area,Williamnagar,Low,Solved
+914,2026-07-02,Afternoon,Cybercrime,Market,Jowai,High,Solved
+915,2026-07-03,Night,Theft,Public Place,Jowai,Low,Under Investigation
+916,2026-07-04,Afternoon,Theft,Residential Area,Jowai,Medium,Pending
+917,2026-07-05,Afternoon,Assault,Residential Area,Williamnagar,Low,Under Investigation
+918,2026-07-06,Night,Burglary,Market,Nongpoh,Medium,Pending
+919,2026-07-07,Night,Robbery,Commercial Area,Baghmara,Medium,Solved
+920,2026-07-08,Night,Theft,Public Place,Baghmara,Medium,Under Investigation
+921,2026-07-09,Morning,Fraud,Highway,Tura,Medium,Solved
+922,2026-07-10,Evening,Assault,Market,Baghmara,Medium,Pending
+923,2026-07-11,Morning,Robbery,Commercial Area,Baghmara,Low,Pending
+924,2026-07-12,Evening,Assault,Highway,Jowai,Medium,Pending
+925,2026-07-13,Morning,Robbery,Residential Area,Jowai,Low,Solved
+926,2026-07-14,Evening,Robbery,Residential Area,Williamnagar,Medium,Pending
+927,2026-07-15,Morning,Cybercrime,Highway,Tura,High,Solved
+928,2026-07-16,Night,Theft,Market,Shillong,Medium,Under Investigation
+929,2026-07-17,Afternoon,Assault,Residential Area,Tura,High,Pending
+930,2026-07-18,Morning,Assault,Public Place,Tura,Medium,Pending
+931,2026-07-19,Evening,Cybercrime,Highway,Nongpoh,Medium,Pending
+932,2026-07-20,Night,Fraud,Highway,Williamnagar,Medium,Under Investigation
+933,2026-07-21,Morning,Fraud,Residential Area,Nongpoh,High,Pending
+934,2026-07-22,Morning,Theft,Market,Tura,High,Solved
+935,2026-07-23,Night,Theft,Public Place,Tura,Medium,Solved
+936,2026-07-24,Morning,Burglary,Market,Tura,Low,Pending
+937,2026-07-25,Afternoon,Cybercrime,Commercial Area,Baghmara,Medium,Pending
+938,2026-07-26,Morning,Fraud,Commercial Area,Nongpoh,High,Under Investigation
+939,2026-07-27,Afternoon,Robbery,Residential Area,Tura,Medium,Under Investigation
+940,2026-07-28,Afternoon,Assault,Residential Area,Jowai,High,Under Investigation
+941,2026-07-29,Night,Theft,Residential Area,Williamnagar,High,Pending
+942,2026-07-30,Morning,Assault,Commercial Area,Williamnagar,High,Under Investigation
+943,2026-07-31,Night,Assault,Market,Jowai,Medium,Under Investigation
+944,2026-08-01,Morning,Burglary,Market,Williamnagar,High,Solved
+945,2026-08-02,Morning,Fraud,Residential Area,Baghmara,High,Under Investigation
+946,2026-08-03,Evening,Theft,Public Place,Baghmara,Medium,Solved
+947,2026-08-04,Morning,Assault,Market,Shillong,High,Solved
+948,2026-08-05,Night,Theft,Commercial Area,Shillong,Medium,Under Investigation
+949,2026-08-06,Afternoon,Robbery,Highway,Shillong,High,Solved
+950,2026-08-07,Morning,Burglary,Highway,Williamnagar,Low,Pending
+951,2026-08-08,Evening,Robbery,Highway,Baghmara,Low,Pending
+952,2026-08-09,Night,Theft,Public Place,Baghmara,High,Under Investigation
+953,2026-08-10,Morning,Theft,Residential Area,Baghmara,Low,Pending
+954,2026-08-11,Night,Fraud,Commercial Area,Jowai,Medium,Solved
+955,2026-08-12,Evening,Assault,Public Place,Baghmara,Low,Pending
+956,2026-08-13,Evening,Assault,Commercial Area,Jowai,High,Under Investigation
+957,2026-08-14,Night,Robbery,Commercial Area,Shillong,High,Under Investigation
+958,2026-08-15,Morning,Burglary,Residential Area,Shillong,Medium,Solved
+959,2026-08-16,Afternoon,Cybercrime,Highway,Williamnagar,High,Under Investigation
+960,2026-08-17,Evening,Assault,Residential Area,Shillong,Medium,Pending
+961,2026-08-18,Morning,Fraud,Public Place,Williamnagar,Low,Under Investigation
+962,2026-08-19,Morning,Robbery,Public Place,Tura,Low,Solved
+963,2026-08-20,Afternoon,Robbery,Public Place,Tura,Medium,Under Investigation
+964,2026-08-21,Evening,Cybercrime,Residential Area,Nongpoh,Medium,Pending
+965,2026-08-22,Evening,Fraud,Commercial Area,Williamnagar,High,Solved
+966,2026-08-23,Morning,Burglary,Commercial Area,Nongpoh,Low,Pending
+967,2026-08-24,Morning,Fraud,Market,Nongpoh,Medium,Solved
+968,2026-08-25,Afternoon,Burglary,Public Place,Tura,Low,Under Investigation
+969,2026-08-26,Afternoon,Fraud,Commercial Area,Williamnagar,Medium,Solved
+970,2026-08-27,Evening,Fraud,Market,Tura,Low,Solved
+971,2026-08-28,Night,Theft,Commercial Area,Nongpoh,High,Under Investigation
+972,2026-08-29,Evening,Robbery,Public Place,Williamnagar,Low,Pending
+973,2026-08-30,Morning,Fraud,Highway,Nongpoh,Low,Under Investigation
+974,2026-08-31,Evening,Cybercrime,Public Place,Baghmara,Low,Solved
+975,2026-09-01,Night,Fraud,Residential Area,Williamnagar,Low,Under Investigation
+976,2026-09-02,Afternoon,Assault,Commercial Area,Williamnagar,Low,Solved
+977,2026-09-03,Night,Robbery,Commercial Area,Nongpoh,High,Under Investigation
+978,2026-09-04,Night,Assault,Residential Area,Baghmara,Medium,Under Investigation
+979,2026-09-05,Night,Robbery,Residential Area,Jowai,Low,Pending
+980,2026-09-06,Afternoon,Assault,Highway,Tura,High,Solved
+981,2026-09-07,Night,Fraud,Commercial Area,Nongpoh,Low,Pending
+982,2026-09-08,Night,Fraud,Commercial Area,Williamnagar,Low,Solved
+983,2026-09-09,Night,Theft,Highway,Tura,Medium,Under Investigation
+984,2026-09-10,Morning,Cybercrime,Market,Tura,Low,Solved
+985,2026-09-11,Night,Assault,Highway,Tura,High,Pending
+986,2026-09-12,Afternoon,Burglary,Public Place,Jowai,High,Pending
+987,2026-09-13,Night,Theft,Commercial Area,Shillong,Medium,Pending
+988,2026-09-14,Night,Assault,Residential Area,Nongpoh,Low,Solved
+989,2026-09-15,Afternoon,Assault,Public Place,Shillong,High,Pending
+990,2026-09-16,Night,Theft,Commercial Area,Shillong,Low,Pending
+991,2026-09-17,Afternoon,Fraud,Highway,Shillong,Low,Pending
+992,2026-09-18,Night,Assault,Public Place,Tura,Low,Under Investigation
+993,2026-09-19,Afternoon,Fraud,Commercial Area,Baghmara,Medium,Under Investigation
+994,2026-09-20,Night,Theft,Market,Tura,Low,Solved
+995,2026-09-21,Night,Fraud,Market,Tura,High,Solved
+996,2026-09-22,Morning,Robbery,Residential Area,Williamnagar,Low,Pending
+997,2026-09-23,Morning,Burglary,Commercial Area,Williamnagar,High,Under Investigation
+998,2026-09-24,Night,Assault,Market,Shillong,Low,Pending
+999,2026-09-25,Night,Cybercrime,Highway,Tura,High,Pending
+1000,2026-09-26,Evening,Burglary,Commercial Area,Shillong,High,Under Investigation
