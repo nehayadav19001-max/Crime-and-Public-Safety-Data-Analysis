@@ -57,3 +57,21 @@ This project uses synthetic data, not actual police records. Real crime datasets
 - Introduce interactive dashboards.
 - Add geographical crime mapping.
 - Apply machine learning for trend analysis.
+
+## Virtual Environment Setup
+
+Create a virtual environment:
+
+python -m venv venv
+
+Activate it:
+
+Windows:
+venv\Scripts\activate
+
+macOS/Linux:
+source venv/bin/activate
+
+Install dependencies:
+
+pip install -r requirements.txt
